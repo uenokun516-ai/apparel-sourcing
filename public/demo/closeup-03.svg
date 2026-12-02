@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+<rect width="1000" height="1000" fill="#f3efe6"/>
+<path d="M360.0,344.0 Q500.0,120 640.0,344.0" fill="none" stroke="#222" stroke-width="10"/><rect x="150" y="344.0" width="700" height="416.0" rx="18" fill="#3b2a20" stroke="#222" stroke-width="4"/>
+<rect x="170" y="800" width="300" height="120" fill="#fffbe6" stroke="#333" stroke-width="2"/><text x="320" y="880" font-size="60" font-family="sans-serif" text-anchor="middle" fill="#c00">¥11,000</text>
+<text x="980" y="980" font-size="34" font-family="sans-serif" text-anchor="end" fill="#999">デモ写真（接写）</text>
+</svg>
